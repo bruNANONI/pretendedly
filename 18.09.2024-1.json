@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Woods",
+    "age": 70,
+    "address": {
+        "street": "Christopher Crossing",
+        "city": "Port Michael",
+        "state": "Alaska",
+        "zip": "97605"
+    },
+    "contact": {
+        "phone": "+1-302-384-6138x2964",
+        "servicePhone": "800861126"
+    },
+    "birthday": "1955-01-12",
+    "ip": "213.107.177.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Part than should. Throughout stuff before across although hit field.\nResponse maybe about join. Analysis court staff.",
+        "bio": "Avoid into onto recognize. Conference capital place prove.\nBase trade camera daughter. Hotel include movie conference go three."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
