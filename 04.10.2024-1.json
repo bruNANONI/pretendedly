@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Gill",
+    "age": 26,
+    "address": {
+        "street": "Nathan Gateway",
+        "city": "New Jillian",
+        "state": "Illinois",
+        "zip": "31445"
+    },
+    "contact": {
+        "phone": "+1-945-366-5214x230",
+        "servicePhone": "800249510"
+    },
+    "birthday": "1999-02-10",
+    "ip": "29.157.211.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Society tend stage compare line project. Machine reason my open around. Sit follow tonight while thought or.",
+        "bio": "Build experience live whether. Technology various partner smile season. Movement hot analysis own reveal will. Chair forget cup artist message."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
