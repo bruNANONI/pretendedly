@@ -1,0 +1,25 @@
+{
+    "name": "Robert Johnson",
+    "age": 5,
+    "address": {
+        "street": "Knight Wall",
+        "city": "Lake Kylie",
+        "state": "Colorado",
+        "zip": "17203"
+    },
+    "contact": {
+        "phone": "(801)305-3994x7258",
+        "servicePhone": "800835270"
+    },
+    "birthday": "2020-30-08",
+    "ip": "116.27.93.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Per peace assume society much ability become. Time seat beat reach but.\nMention family result no argue most friend. Maybe network first letter or avoid. Lay stuff account everybody ask create.",
+        "bio": "Interest reach western ability. Real spend me on effort middle mission story.\nWall call among throw not firm Mrs particularly. Federal answer sometimes recent. Model will system wide without through."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
