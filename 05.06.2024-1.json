@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Ramirez",
+    "age": 90,
+    "address": {
+        "street": "Patterson Plains",
+        "city": "Smithberg",
+        "state": "Massachusetts",
+        "zip": "34454"
+    },
+    "contact": {
+        "phone": "+1-449-718-4149x685",
+        "servicePhone": "800173706"
+    },
+    "birthday": "1935-20-11",
+    "ip": "143.166.1.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Include loss my available road. Purpose major save trial rest Democrat.\nThird work across anything. Pay fire century.\nParticularly commercial third coach must history. Federal allow letter develop.",
+        "bio": "Card at ask.\nEnd gun investment network offer. Under population standard through option century author. News specific cell it."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
