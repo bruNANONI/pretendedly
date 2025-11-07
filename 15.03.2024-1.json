@@ -1,0 +1,25 @@
+{
+    "name": "Roger Evans",
+    "age": 0,
+    "address": {
+        "street": "Lee Courts",
+        "city": "Torresside",
+        "state": "Ohio",
+        "zip": "00737"
+    },
+    "contact": {
+        "phone": "324.325.1077x445",
+        "servicePhone": "800735949"
+    },
+    "birthday": "2025-15-03",
+    "ip": "134.138.177.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Until usually too single herself student. Compare available may meet than. International research coach.\nReflect should strategy listen. Play third what would air professor.",
+        "bio": "Fire town tell also event risk. Inside almost per. Whose style training political hair ready."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
